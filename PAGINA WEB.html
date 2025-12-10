@@ -1,0 +1,175 @@
+<!DOCTYPE html>  
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Proyecto UPRIT - Grupo 2</title>
+<style>
+  body { margin:0; font-family: Arial, sans-serif; background:#f2f2f2; }
+  .sidebar {
+    width: 260px; height: 100vh;
+    background: #7b0c2e; color: white;
+    position: fixed; top: 0; left: 0;
+    padding-top: 20px; text-align: center;
+  }
+  .sidebar img { width: 140px; margin-bottom: 10px; }
+  .sidebar h3 { margin:10px 0; }
+  .sidebar button {
+    width: 80%; padding: 12px; margin: 8px auto;
+    background: #a31a3d; border: none; border-radius: 8px;
+    color: white; font-size: 16px; cursor: pointer;
+  }
+  .sidebar button:hover { background: #8b1431; }
+
+  .content { margin-left: 280px; padding: 20px; }
+
+  /* 👇 Logo superior bajado un poco más */
+  .logo-top {
+    width: 230px;
+    position: absolute;
+    top: 55px;
+    right: 25px;
+  }
+
+  .card {
+    background: white; border-radius: 10px;
+    padding: 20px; margin-bottom: 25px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  }
+  h1, h2 { color: #7b0c2e; }
+  h2 {
+    border-left: 5px solid #7b0c2e;
+    padding-left: 10px;
+  }
+
+  .img-ej {
+    width: 100%; border-radius: 10px;
+    margin-top: 15px;
+  }
+
+  .btn-respuesta {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #7b0c2e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+  }
+  .btn-respuesta:hover { background: #5c0a24; }
+
+  .respuesta {
+    display: none;
+    background: #f9f9f9;
+    border-left: 4px solid #7b0c2e;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <img src="https://uprit.edu.pe/favicon/favicon.svg" alt="Logo UPRIT Sidebar">
+    <h3>GRUPO 2</h3>
+    <button onclick="location.href='#caratula'">Carátula</button>
+    <button onclick="location.href='#ej1'">Ejercicio 1</button>
+    <button onclick="location.href='#ej2'">Ejercicio 2</button>
+  </div>
+
+  <div class="content">
+
+    <!-- Logo superior derecho -->
+    <img class="logo-top" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREu-KMF0k0Id2cz4cq6MPNiihTvfUSaARLvw&s" alt="UPRIT Universidad">
+
+    <!-- Carátula -->
+    <div class="card" id="caratula">
+      <h1>Universidad Privada de Trujillo – UPRIT</h1>
+      <h2>Carátula del Trabajo – Arquitectura de Entornos Web</h2>
+      <p><strong>Curso:</strong> Arquitectura de Entornos Web</p>
+      <p><strong>Profesor:</strong> José Arturo</p>
+      <p><strong>Grupo:</strong> Grupo 2</p>
+
+      <h2>Integrantes</h2>
+      <ol>
+        <li>Bances González, Hubelcer Joel</li>
+        <li>Cabello Hermosilla, Alan Saúl</li>
+        <li>Durand Pereda, Luis Angel Wilfredo</li>
+        <li>Martínez Chagua, Ana Julia</li>
+        <li>Pacheco Céspedes, Yus Mayly</li>
+        <li>Rodríguez Altamiza, Yolvi Jhonatan</li>
+      </ol>
+    </div>
+
+    <!-- EJERCICIO 1 -->
+    <div class="card" id="ej1">
+      <h2>Ejercicio 1 – Suma y resta</h2>
+
+      <h3>🎬 Tutorial</h3>
+      <p>
+        🔗 <a href="https://www.youtube.com/watch?v=d5ZtJadDEaE" target="_blank">
+        https://www.youtube.com/watch?v=d5ZtJadDEaE</a>
+      </p>
+
+      <img class="img-ej"
+        src="https://media.baamboozle.com/uploads/images/245264/1611537955_178020">
+
+      <h3>📝 Problema</h3>
+      <p>En la biblioteca había <strong>245</strong> libros. El lunes llegaron <strong>38</strong> libros nuevos.  
+      El martes se prestaron <strong>57</strong> libros. ¿Cuántántos libros hay ahora?</p>
+
+      <button class="btn-respuesta" onclick="toggleRes1()">Ver respuesta</button>
+
+      <div class="respuesta" id="res1">
+        <p><strong>Desarrollo:</strong></p>
+        <p>245 + 38 = 283</p>
+        <p>283 – 57 = 226</p>
+        <p><strong>➡ Respuesta final: 226 libros.</strong></p>
+      </div>
+    </div>
+
+    <!-- EJERCICIO 2 -->
+    <div class="card" id="ej2">
+      <h2>Ejercicio 2 – Área del rectángulo</h2>
+
+      <h3>🎬 Tutorial</h3>
+      <p>
+        🔗 <a href="https://www.youtube.com/watch?v=-FvTH9sdL3Q" target="_blank">
+        https://www.youtube.com/watch?v=-FvTH9sdL3Q</a>
+      </p>
+
+      <img class="img-ej"
+        src="https://math3logic.com/wp-content/uploads/2024/01/Formulas-de-area-math3logic.png">
+
+      <h3>📝 Problema</h3>
+      <p>Jardín de <strong>8 m</strong> de largo y <strong>6 m</strong> de ancho. ¿Cuál es su área?</p>
+
+      <button class="btn-respuesta" onclick="toggleRes2()">Ver respuesta</button>
+
+      <div class="respuesta" id="res2">
+        <p><strong>Desarrollo:</strong></p>
+        <p>Área = Largo × Ancho</p>
+        <p>Área = 8 × 6 = 48</p>
+        <p><strong>➡ Respuesta final: 48 m².</strong></p>
+      </div>
+    </div>
+
+  </div>
+
+<script>
+function toggleRes1(){
+  const d = document.getElementById("res1");
+  d.style.display = (d.style.display === "block") ? "none" : "block";
+}
+function toggleRes2(){
+  const d = document.getElementById("res2");
+  d.style.display = (d.style.display === "block") ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
+ 
